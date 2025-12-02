@@ -38,7 +38,11 @@ Users can search for any city or use their current location to get accurate weat
 ---
 ## 📂 Project Structure
 weather-app/
+
 │── index.html
+
 │── style.css
+
 │── script.js
+
 └── README.md
